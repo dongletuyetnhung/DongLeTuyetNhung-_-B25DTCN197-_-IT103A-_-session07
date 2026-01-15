@@ -1,0 +1,33 @@
+h1{
+    color: rgb(38, 95, 95);
+    font-size: 70px;
+    text-align: center;
+
+}
+body {
+    
+    margin: 50px;
+}
+label{
+    color: rgb(38, 95, 95) ;
+    font-size: 20px;
+    font-weight: bold;
+}
+input{
+    font-size: 30px;
+}
+select{
+    font-size: 30px;
+}
+textarea ::placeholder{
+    font-size: 10px;
+}
+textarea{
+    font-size: 30px;
+}
+button{
+    background-color: rgb(38, 95, 95);
+    color: white;
+    font-size: 30px;
+}
+
